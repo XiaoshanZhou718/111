@@ -1,0 +1,51 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---------- 本项目运行时产物 ----------
+# 结果缓存（含本机绝对路径，不该进仓库）
+.sonar_cache/
+# 每次运行生成的输出目录
+分析输出_*/
+输出_*/
+_report_out/
+运行日志.txt
+
+# ---------- 数据与模型 ----------
+# 输入数据每次不同，不进仓库；确需附带示例数据时用 git add -f 强制加入
+*.npz
+*.npy
+*.pt
+*.pth
+*.onnx
+*.xlsx
+*.xls
+# 训练产物
+models/
+train_log*.csv
+# 训练/预测 bat 之间的记忆：上次用过的数据路径（本机绝对路径）
+last_data.txt
+# 但 Docker/依赖清单里的示例表格除外（如以后需要，按名字单独放行）
+!requirements*.txt
+
+# ---------- 编辑器与系统 ----------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 本地临时 ----------
+*.log
+*.tmp
+~$*
